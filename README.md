@@ -4,15 +4,17 @@ Screenshot bubble, screen recorder and ad blocker for Android. **made by prism**
 
 ## Download
 
-**[Download Glint 1.2.1](https://github.com/woodskruz0-lab/glint/raw/main/Glint-1.2.1.apk)** (Android 8.0 or newer)
+**[Download Glint 1.3.0](https://github.com/woodskruz0-lab/glint/raw/main/Glint-1.3.0.apk)** (Android 8.0 or newer)
 
 Already have Glint? You don't need this: the app checks for updates and asks before installing.
 
-## What's new in 1.2.1
+## What's new in 1.3.0
 
-• The updater is now connected, so this is the last version you install by hand
-• Every update is checked byte for byte before it installs
-• Includes everything from 1.2.0: app sound recording, the bubble hides while recording, 3-2-1 countdown, Quick Settings tile
+• Themes: Midnight, Ocean, Ember, Forest, Rose and Graphite (Settings → Theme)
+• Volume key shortcut: press a volume key 2, 3 or 4 times to take a screenshot, start or stop recording, or hide the bubble
+• Bubble size, and fade when idle
+• Shutter sound, vibration and thumbnail time settings
+• Countdown before recording: off, 3 or 5 seconds
 
 ## Features
 
@@ -24,5 +26,5 @@ Already have Glint? You don't need this: the app checks for updates and asks bef
 
 ## Files
 
-- `Glint-1.2.1.apk`: the app
+- `Glint-1.3.0.apk`: the app
 - `update.json`: what the in-app updater reads (version, notes, SHA-256)

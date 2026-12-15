@@ -1,8 +1,8 @@
 {
-  "version": "1.2.1",
-  "code": 4,
-  "apk": "Glint-1.2.1.apk",
-  "size": 119810,
-  "sha256": "b1c425a6ec2fc62fdc0ef316d3300827176f4e2552ab6edba91ecb2fe801834e",
-  "notes": "\u2022 The updater is now connected, so this is the last version you install by hand\n\u2022 Every update is checked byte for byte before it installs\n\u2022 Includes everything from 1.2.0: app sound recording, the bubble hides while recording, 3-2-1 countdown, Quick Settings tile"
+  "version": "1.3.0",
+  "code": 5,
+  "apk": "Glint-1.3.0.apk",
+  "size": 132168,
+  "sha256": "f719808b1738e01108cba2a4c5fc32034e25ced52c0a1dcc93734a660bbad4e8",
+  "notes": "\u2022 Themes: Midnight, Ocean, Ember, Forest, Rose and Graphite (Settings \u2192 Theme)\n\u2022 Volume key shortcut: press a volume key 2, 3 or 4 times to take a screenshot, start or stop recording, or hide the bubble\n\u2022 Bubble size, and fade when idle\n\u2022 Shutter sound, vibration and thumbnail time settings\n\u2022 Countdown before recording: off, 3 or 5 seconds"
 }
